@@ -366,3 +366,20 @@ a:visited {
         scroll-behavior: auto;
     }
 }
+/* Blog category pages — append to assets/main.scss */
+.blog-hub { padding: 56px 0 72px; }
+.blog-hub h1 { font-size: clamp(32px, 5vw, 42px); font-weight: 700; margin: 12px 0; }
+.blog-hub .blog-intro { color: var(--muted, #64748b); margin-bottom: 32px; }
+.blog-hub > h2 { font-size: 22px; font-weight: 650; margin: 32px 0 16px; }
+.blog-category-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; }
+.blog-hub .blog-category, .blog-hub .blog-post-card { display: block; border: 1px solid var(--border,#e2e8f0); border-radius: 10px; padding: 22px; color: var(--text,#202b38); text-decoration: none; background: white; }
+.blog-hub .blog-category:hover, .blog-hub .blog-post-card:hover { border-color: #94a3b8; background: #f8fafc; text-decoration: none; }
+.blog-category h3 { font-size: 21px; font-weight: 650; margin: 0 0 8px; }
+.blog-category p { font-size: 14px; color: var(--muted,#64748b); margin-bottom: 16px; }
+.blog-category span, .blog-back { font-size: 13px; color: var(--accent,#243b53); }
+.blog-hub .blog-list { display: grid; gap: 12px; margin-top: 24px; }
+.blog-hub .blog-post-card { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 18px 22px; }
+.blog-hub .blog-post-card h2 { font-size: 18px; font-weight: 600; line-height: 1.5; margin: 0; border: 0; padding: 0; }
+.blog-hub .blog-meta { font-size: 12px; color: var(--muted,#64748b); margin: 0 0 5px; }
+.blog-empty { padding: 24px; border: 1px dashed #cbd5e1; border-radius: 8px; color: #64748b; }
+@media (max-width: 700px) { .blog-category-grid { grid-template-columns: 1fr; } .blog-hub { padding: 32px 0 48px; } }

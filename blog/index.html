@@ -1,0 +1,20 @@
+---
+layout: default
+title: Blog
+permalink: /blog/
+---
+<section class="blog-hub">
+  <p class="section-number">TECHNICAL NOTES</p>
+  <h1>Blog</h1>
+  <p class="blog-intro">Notes on cybersecurity, systems, and networking.</p>
+  <h2>News &amp; Trends</h2>
+  <a class="blog-category" href="{{ '/blog/security-news/' | relative_url }}">
+    <h3>Security News</h3><p>보안 관련 사회 이슈 및 최신 동향</p>
+    <span>{{ site.categories['Security News'] | size }} posts &rarr;</span>
+  </a>
+  <h2>Study Notes</h2>
+  <div class="blog-category-grid">
+    <a class="blog-category" href="{{ '/blog/linux/' | relative_url }}"><h3>Linux</h3><p>리눅스 명령어, 시스템 및 Bandit 학습 기록</p><span>{{ site.categories['Linux'] | size }} posts &rarr;</span></a>
+    <a class="blog-category" href="{{ '/blog/security/' | relative_url }}"><h3>Security</h3><p>보안 개념 및 실습 기록</p><span>{{ site.categories['Security'] | size }} posts &rarr;</span></a>
+  </div>
+</section>

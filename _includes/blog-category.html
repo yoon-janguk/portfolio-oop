@@ -1,0 +1,15 @@
+<section class="blog-hub">
+  <a class="blog-back" href="{{ '/blog/' | relative_url }}">&larr; All categories</a>
+  <h1>{{ page.title | escape }}</h1>
+  {% assign posts = site.categories[page.category] %}
+  <p class="blog-intro">{{ page.description | escape }} · {{ posts | size }} posts</p>
+  <div class="blog-list">
+  {% for post in posts %}
+    <a class="blog-post-card" href="{{ post.url | relative_url }}">
+      <div><p class="blog-meta">{{ post.date | date: "%Y.%m.%d" }}</p><h2>{{ post.title | escape }}</h2></div><span aria-hidden="true">&rarr;</span>
+    </a>
+  {% else %}
+    <p class="blog-empty">아직 등록된 게시글이 없습니다.</p>
+  {% endfor %}
+  </div>
+</section>
