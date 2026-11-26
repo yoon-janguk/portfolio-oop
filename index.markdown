@@ -17,9 +17,6 @@ layout: default
            href="https://github.com/yoon-janguk">
             GitHub ↗
         </a>
-        <a class="btn btn-outline" href="#projects">
-            View Projects ↓
-        </a>
     </div>
 </section>
 

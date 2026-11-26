@@ -5,6 +5,10 @@ date: 2026-08-31 00:00:00 +0900
 categories: ["Security News"]
 ---
 
+> 본 게시글은 유튜브 채널 [Normaltic Place (노말틱)](https://www.youtube.com/@Normaltic)의 영상을 참고하여 개인적인 보안 학습 목적으로 작성한 기록입니다.
+>
+> 출처: [Normaltic Place - 원본 영상](https://www.youtube.com/watch?v=NJ6Sac7YJ3g)
+
 ## 왜 알리만 들어가면 소리가 끊길까
 
 > 어떤 한 개발자가 멀티 포인트(두대의 장치를 연결 후 소리가 나는 장치의 소리를 내보내는 기능)를 지원하는 헤드폰을 사용중에 알리 익스프레스 사이트만 들어가면 듣고 있던 노래의 소리가 끊기는 현상 발견 이후 문제점을 찾기 시작했다.

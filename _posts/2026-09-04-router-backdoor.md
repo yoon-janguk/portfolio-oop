@@ -5,6 +5,10 @@ date: 2026-09-04 00:00:00 +0900
 categories: ["Security News"]
 ---
 
+> 본 게시글은 유튜브 채널 [Normaltic Place (노말틱)](https://www.youtube.com/@Normaltic)의 영상을 참고하여 개인적인 보안 학습 목적으로 작성한 기록입니다.
+>
+> 출처: [Normaltic Place - 원본 영상](https://www.youtube.com/watch?v=nyozHoC4tOY)
+
 ## 공유기 해킹이 꽤나 인기 있는 이유
 
 공유기는 쉽게 말하면 와이파이 기계이다. 즉 와이파이가 가능한 장소라면 어디나 이 공유기가 설치 되어 있다고 볼 수 있다.

@@ -5,6 +5,10 @@ date: 2026-08-28 00:00:00 +0900
 categories: ["Security News"]
 ---
 
+> 본 게시글은 유튜브 채널 [Normaltic Place (노말틱)](https://www.youtube.com/@Normaltic)의 영상을 참고하여 개인적인 보안 학습 목적으로 작성한 기록입니다.
+>
+> 출처: [Normaltic Place - 원본 영상](https://www.youtube.com/watch?v=-LC8Veshp4s)
+
 # 미국에서 민간 기업에게 해킹 허가증을 발급하기 시작했다
 
 ## 왜 블랙해커들 상대로 우리는 방어만 하고 있을까에서 시작된 정책

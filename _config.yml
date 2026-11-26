@@ -19,7 +19,6 @@
 # in the templates via {{ site.myvariable }}.
 
 title: Janguk Yoon
-description: Computer Engineering Student
 baseurl: ""
 url: "https://yoon-janguk.github.io"
 

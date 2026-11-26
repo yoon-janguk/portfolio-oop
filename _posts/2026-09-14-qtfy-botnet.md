@@ -5,6 +5,10 @@ date: 2026-09-14 00:00:00 +0900
 categories: ["Security News"]
 ---
 
+> 본 게시글은 유튜브 채널 [Normaltic Place (노말틱)](https://www.youtube.com/@Normaltic)의 영상을 참고하여 개인적인 보안 학습 목적으로 작성한 기록입니다.
+>
+> 출처: [Normaltic Place - 원본 영상](https://www.youtube.com/watch?v=o6l2yu1YTUw)
+
 ## 대규모 봇넷에 대해서
 
 #### 사전 정보

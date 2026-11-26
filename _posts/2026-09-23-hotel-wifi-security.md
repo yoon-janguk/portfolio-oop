@@ -5,6 +5,10 @@ date: 2026-09-23 00:00:00 +0900
 categories: ["Security News"]
 ---
 
+> 본 게시글은 유튜브 채널 [Normaltic Place (노말틱)](https://www.youtube.com/@Normaltic)의 영상을 참고하여 개인적인 보안 학습 목적으로 작성한 기록입니다.
+>
+> 출처: [Normaltic Place - 원본 영상](https://www.youtube.com/watch?v=Xyab5Q-k268)
+
 ## 전 세계에서 해킹된 호텔 와이파이를 발견했다.
 
 #### 호텔 와이파이를 사용해도 되는가?
