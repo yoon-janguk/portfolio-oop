@@ -1,8 +1,16 @@
 ---
 layout: default
 title: Linux
-category: Linux
-description: 리눅스 명령어, 시스템 및 Bandit 학습 기록
 permalink: /blog/linux/
 ---
-{% include blog-category.html %}
+<section class="blog-hub">
+<a class="blog-back" href="{{ '/blog/' | relative_url }}">&larr; All categories</a>
+<h1>Linux</h1><p class="blog-intro">리눅스 명령어 및 시스템 학습 기록</p>
+{% assign basics = site.categories['Linux'] | where: 'series', 'linux-basics' %}
+<a class="blog-category" href="{{ '/blog/linux/basics/' | relative_url }}"><h3>Linux Basics</h3><p>Segfault 리눅스 기초 강의 학습 기록</p><span>{{ basics | size }} posts &rarr;</span></a>
+{% assign bandit = site.categories['Linux'] | where: 'series', 'bandit' %}
+<a class="blog-category" href="{{ '/blog/linux/bandit/' | relative_url }}"><h3>OverTheWire: Bandit</h3><p>레벨별 문제 풀이 및 Linux 학습 기록</p><span>{{ bandit | size }} posts &rarr;</span></a>
+<h2>Other Study Notes</h2><div class="blog-list">
+{% assign others = site.categories['Linux'] | where_exp: 'post', "post.series != 'bandit'" | where_exp: 'post', "post.series != 'linux-basics'" %}
+{% for post in others %}<a class="blog-post-card" href="{{ post.url | relative_url }}"><div><p class="blog-meta">{{ post.date | date: '%Y.%m.%d' }}</p><h2>{{ post.title | escape }}</h2></div><span>&rarr;</span></a>{% else %}<p class="blog-empty">아직 등록된 일반 학습 기록이 없습니다.</p>{% endfor %}
+</div></section>

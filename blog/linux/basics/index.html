@@ -1,0 +1,12 @@
+---
+layout: default
+title: Linux Basics
+permalink: /blog/linux/basics/
+---
+<section class="blog-hub">
+<a class="blog-back" href="{{ '/blog/linux/' | relative_url }}">&larr; Linux</a>
+<h1>Linux Basics</h1>
+{% assign lessons = site.categories['Linux'] | where: 'series', 'linux-basics' | sort: 'lesson_order' %}
+<p class="blog-intro">Segfault 리눅스 기초 강의 학습 기록 · {{ lessons | size }} posts</p>
+<div class="blog-list">{% for post in lessons %}<a class="blog-post-card" href="{{ post.url | relative_url }}"><div><p class="blog-meta">{{ post.date | date: '%Y.%m.%d' }}</p><h2>{{ post.title | escape }}</h2></div><span>&rarr;</span></a>{% endfor %}</div>
+</section>
