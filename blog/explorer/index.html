@@ -1,0 +1,53 @@
+---
+layout: default
+title: Blog Explorer
+permalink: /blog/explorer/
+---
+
+<section class="blog-hub">
+    <a class="blog-back" href="{{ '/blog/' | relative_url }}">
+        &larr; Back to Blog
+    </a>
+
+    <h1>Blog Explorer</h1>
+
+    <p class="blog-intro">
+        Search and explore technical notes.
+    </p>
+
+
+    <div class="blog-filters">
+        <input type="search" id="keyword"
+               placeholder="Search posts...">
+
+        <label for="category">Category</label>
+        <select id="category">
+            <option value="All">All</option>
+            <option value="Linux">Linux</option>
+            <option value="Security">Security</option>
+            <option value="Security News">Security News</option>
+        </select>
+
+        <label for="series">Series</label>
+        <select id="series">
+            <option value="All">All</option>
+            <option value="bandit">Bandit</option>
+            <option value="linux-basics">Linux Basics</option>
+        </select>
+
+        <label for="sort">Sort by</label>
+        <select id="sort">
+            <option value="newest">Newest first</option>
+            <option value="oldest">Oldest first</option>
+        </select>
+
+        <button type="button" id="reset">
+            Reset filters
+        </button>
+    </div>
+
+    <div id="postList" class="blog-list"></div>
+</section><div id="postList" class="blog-list"></div>
+<script type="module"
+        src="{{ '/assets/js/main.js' | relative_url }}">
+</script>
