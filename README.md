@@ -1,6 +1,10 @@
 # Portfolio OOP
 
 기존 Jekyll 기반 개인 포트폴리오에 객체지향 프로그래밍을 적용하여 블로그 탐색 기능을 개선한 프로젝트입니다.
+## 배포 링크
+
+- [개선된 포트폴리오](https://yoon-janguk.github.io/portfolio-oop/)
+- [Blog Explorer](https://yoon-janguk.github.io/portfolio-oop/blog/explorer/)
 
 ## 1. Project Overview
 
