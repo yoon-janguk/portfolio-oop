@@ -16,3 +16,5 @@ sass:
     - import
     - global-builtin
     - color-functions
+
+exclude:

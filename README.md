@@ -49,8 +49,6 @@ portfolio-oop/
 │   ├── index.html
 │   └── explorer/index.html
 ├── docs/screenshots/
-├── tests/blog.test.js
-├── package.json
 └── README.md
 ```
 
