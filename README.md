@@ -25,6 +25,11 @@
 | 상태 관리 | 통합 필터 상태 없음 | FilterState |
 | 화면 출력 | 정적 HTML | PostRenderer |
 | 기능 제어 | 통합 제어 객체 없음 | BlogController |
+객체지향 개선 작업을 시작하기 전의 소스를 별도의 커밋으로 보존하였으며, 아래 링크를 통해 개선 전후의 코드와 변경 사항을 확인할 수 있습니다.
+
+- [개선 전 포트폴리오](https://github.com/yoon-janguk/portfolio-oop/tree/b84f583)
+- [개선 후 포트폴리오](https://github.com/yoon-janguk/portfolio-oop/tree/main)
+- [개선 전후 코드 비교](https://github.com/yoon-janguk/portfolio-oop/compare/b84f583...main)
 
 ## 4. Project Structure
 
