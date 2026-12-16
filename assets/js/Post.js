@@ -70,10 +70,12 @@ export class Post {
     }
 
     matchesCategory(category) {
-        return this.#categories.includes(category);
+        return category === "All" ||
+            this.#categories.includes(category);
     }
 
     matchesSeries(series) {
-        return this.#series === series;
+        return series === "All" ||
+            this.#series === series;
     }
 }

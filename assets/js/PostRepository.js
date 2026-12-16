@@ -34,4 +34,25 @@ export class PostRepository {
             post => post.matchesKeyword(keyword)
         );
     }
+    filter(state) {
+        const result = [];
+
+        for (const post of this.#posts) {
+            if (
+                post.matchesKeyword(state.keyword) &&
+                post.matchesCategory(state.category) &&
+                post.matchesSeries(state.series)
+            ) {
+                result.push(post);
+            }
+        }
+
+        if (state.sort === "newest") {
+            result.sort((a, b) => b.date.localeCompare(a.date));
+        } else {
+            result.sort((a, b) => a.date.localeCompare(b.date));
+        }
+
+        return result;
+    }
 }
