@@ -15,31 +15,36 @@ permalink: /blog/explorer/
         Search and explore technical notes.
     </p>
 
-
-    <div class="blog-filters">
+    <div class="explorer-controls">
         <input type="search" id="keyword"
                placeholder="Search posts...">
 
-        <label for="category">Category</label>
-        <select id="category">
-            <option value="All">All</option>
-            <option value="Linux">Linux</option>
-            <option value="Security">Security</option>
-            <option value="Security News">Security News</option>
-        </select>
+        <div class="explorer-filter">
+            <label for="category">Category</label>
+            <select id="category">
+                <option value="All">All</option>
+                <option value="Linux">Linux</option>
+                <option value="Security">Security</option>
+                <option value="Security News">Security News</option>
+            </select>
+        </div>
 
-        <label for="series">Series</label>
-        <select id="series">
-            <option value="All">All</option>
-            <option value="bandit">Bandit</option>
-            <option value="linux-basics">Linux Basics</option>
-        </select>
+        <div class="explorer-filter">
+            <label for="series">Series</label>
+            <select id="series">
+                <option value="All">All</option>
+                <option value="bandit">Bandit</option>
+                <option value="linux-basics">Linux Basics</option>
+            </select>
+        </div>
 
-        <label for="sort">Sort by</label>
-        <select id="sort">
-            <option value="newest">Newest first</option>
-            <option value="oldest">Oldest first</option>
-        </select>
+        <div class="explorer-filter">
+            <label for="sort">Sort by</label>
+            <select id="sort">
+                <option value="newest">Newest first</option>
+                <option value="oldest">Oldest first</option>
+            </select>
+        </div>
 
         <button type="button" id="reset">
             Reset filters
@@ -47,7 +52,8 @@ permalink: /blog/explorer/
     </div>
 
     <div id="postList" class="blog-list"></div>
-</section><div id="postList" class="blog-list"></div>
+</section>
+
 <script type="module"
         src="{{ '/assets/js/main.js' | relative_url }}">
 </script>

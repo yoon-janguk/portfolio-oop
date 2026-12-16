@@ -1,6 +1,5 @@
 ---
 ---
-
 @import "minima";
 
 :root {
@@ -384,4 +383,74 @@ a:visited {
     display: inline-flex;
     align-items: center;
     gap: 8px;
+}
+.explorer-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 16px;
+    padding: 24px;
+    margin: 30px 0;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+.explorer-filter {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex: 1;
+}
+
+.explorer-filter label {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--muted);
+}
+
+.explorer-controls input,
+.explorer-controls select,
+.explorer-controls button {
+    box-sizing: border-box;
+    height: 42px;
+    padding: 0 12px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.explorer-controls input {
+    flex: 1 1 100%;
+    width: 100%;
+}
+
+.explorer-controls select {
+    background: white;
+    min-width: 130px;
+}
+
+.explorer-controls select:disabled {
+    background: #f1f5f9;
+    color: #94a3b8;
+}
+
+.explorer-controls button {
+    background: #23394f;
+    color: white;
+    cursor: pointer;
+}
+
+.explorer-controls button:hover {
+    background: #354e66;
+}
+
+@media (max-width: 600px) {
+    .explorer-filter {
+        flex: 1 1 100%;
+    }
+
+    .explorer-controls button {
+        width: 100%;
+    }
 }
